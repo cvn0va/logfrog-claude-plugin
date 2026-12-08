@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "logfrog": {
+      "type": "http",
+      "url": "https://api.logfrog.io/api/mcp"
+    }
+  }
+}

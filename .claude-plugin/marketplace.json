@@ -1,0 +1,20 @@
+{
+  "name": "logfrog",
+  "owner": {
+    "name": "LogFrog",
+    "email": "support@logfrog.io"
+  },
+  "metadata": {
+    "description": "LogFrog for Claude Code: production errors and broken UX your agent can fix, then verify fixed."
+  },
+  "plugins": [
+    {
+      "name": "logfrog",
+      "source": "./plugins/logfrog",
+      "description": "Connects the LogFrog MCP server and adds /logfrog:checkup, /logfrog:fix, /logfrog:verify and /logfrog:setup.",
+      "version": "0.1.0",
+      "category": "monitoring",
+      "homepage": "https://logfrog.io/docs/agents"
+    }
+  ]
+}

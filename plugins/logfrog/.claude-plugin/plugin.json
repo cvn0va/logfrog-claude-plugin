@@ -1,0 +1,21 @@
+{
+  "name": "logfrog",
+  "version": "0.1.0",
+  "description": "Production errors and broken UX your agent can fix, then verify fixed. Connects the hosted LogFrog MCP server (OAuth) and adds checkup, fix, verify and setup commands.",
+  "author": {
+    "name": "LogFrog",
+    "email": "support@logfrog.io",
+    "url": "https://logfrog.io"
+  },
+  "homepage": "https://logfrog.io/docs/agents",
+  "license": "MIT",
+  "keywords": [
+    "error-tracking",
+    "session-replay",
+    "analytics",
+    "observability",
+    "debugging",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://logfrog.io/privacy"
+}
